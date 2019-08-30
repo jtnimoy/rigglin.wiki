@@ -8,3 +8,27 @@
 + public to cloud for storage
 + style html layout
 + converted background() to blockly colour
++ start variables like width,frameCount
++ start event support like setup() and draw()
+
++ add a few more drawing functions
++ bring in as much blockly builtins as possible
+
+# coverage
+setup
+draw
+createCanvas
+background
+stroke
+fill
+point
+line
+rect
+width
+height
+frameCount
+mouseX
+mouseY
+pmouseX
+pmouseY
+
