@@ -34,6 +34,6 @@ pmouseY
 dist
 
 #upcoming
-red() -- color function
+data folder? how will loadImage work?
 PVector -- first custom type
 alpha channel support
