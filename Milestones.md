@@ -31,9 +31,9 @@ mouseX
 mouseY
 pmouseX
 pmouseY
+dist
 
 #upcoming
-dist() -- first function
 red() -- color function
 PVector -- first custom type
 alpha channel support
